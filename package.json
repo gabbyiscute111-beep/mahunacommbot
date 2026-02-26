@@ -1,0 +1,25 @@
+{
+  "name": "alluree-bot-stuff",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/rest": "^2.6.0",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.4",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.23.0",
+    "pretty-ms": "^9.3.0",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "eslint": "^9.39.2"
+  }
+}
